@@ -1,0 +1,2 @@
+# Emergency-mini-generator
+hackathon 
