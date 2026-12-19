@@ -19,4 +19,5 @@ A compact, PVC-enclosed mini AC generator prototype built by **Team Zasper** for
 
 ## Status
 - **Working:** Enclosed PVC housing, manual rocker-switch drive, coupled synchronous motor AC demo output, and top-mounted bulb/socket testing.
-- **Pending:** Voltage regulation and calibrated power metering.
+- Website is made using AI
+- In pdf some of the parts are made using ai
